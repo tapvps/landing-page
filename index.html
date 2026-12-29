@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TapVPS — launching February 2027</title>
+  <meta name="description" content="TapVPS is a cloud platform we are building to run apps like n8n and Remote on demand, with AI that helps choose and scale the infrastructure.">
+  <meta property="og:title" content="TapVPS — launching February 2027">
+  <meta property="og:description" content="Tell us what you want to run. We’ll work out the infrastructure.">
+  <meta property="og:url" content="https://tapvps.com/">
+  <meta name="theme-color" content="#1a2038">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="TapVPS home">
+        <svg viewBox="14.6 3.5 18.8 41" aria-hidden="true">
+          <defs><linearGradient id="needle" x1=".15" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#5ceccb"/><stop offset="1" stop-color="#14b898"/></linearGradient></defs>
+          <g transform="translate(24 24)">
+            <path fill="#3d4870" d="M0,20.5 Q-2.4,9 -9.4,0 L0,-3.1 L9.4,0 Q2.4,9 0,20.5 Z"/>
+            <path fill="url(#needle)" d="M0,-20.5 Q2.4,-9 9.4,0 L0,3.1 L-9.4,0 Q-2.4,-9 0,-20.5 Z"/>
+          </g>
+        </svg>
+        <span>TapVPS</span>
+      </a>
+      <a class="button button-small" href="#tell-us">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img src="assets/hero-wash.webp" alt="" width="1800" height="1029">
+      <div class="wrap hero-inner">
+        <p class="badge">Launching February 2027</p>
+        <h1>Tell us what you want to run.</h1>
+        <p class="lede">We’re building TapVPS so you don’t have to figure out servers on your own. Pick an app like n8n or Remote, and we’ll help choose the setup and get it running.</p>
+
+        <form id="tell-us" class="ask" action="mailto:hello@pixlotech.com" method="post" enctype="text/plain">
+          <label for="want">What do you want to run?</label>
+          <div class="ask-row">
+            <input id="want" name="want" type="text" maxlength="200" required placeholder="For example, n8n for my business">
+            <button class="button" type="submit">Email us</button>
+          </div>
+          <p class="hint">This opens your email app. You can also write to <a href="mailto:hello@pixlotech.com">hello@pixlotech.com</a>.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="how">
+      <h2 id="how">How it will work</h2>
+      <ol class="cards">
+        <li><span class="step">1</span><h3>Say what you need</h3><p>Name the app or describe your goal, on the web or through your own AI agent using MCP.</p></li>
+        <li><span class="step">2</span><h3>Review the setup</h3><p>Our AI suggests the infrastructure that fits, with the price shown before you decide.</p></li>
+        <li><span class="step">3</span><h3>Get it running</h3><p>We install the software and connect your domain. You get a working address.</p></li>
+      </ol>
+    </section>
+
+    <section class="night" aria-labelledby="scale">
+      <div class="wrap split">
+        <div>
+          <h2 id="scale">Built to change size with you</h2>
+          <p>Needs change after launch. We’re designing TapVPS to use AI to scale your setup up or down, working across AWS services, so you don’t have to manage it yourself.</p>
+        </div>
+        <ul class="points">
+          <li><strong>For businesses and freelancers</strong><span>No infrastructure background needed.</span></li>
+          <li><strong>Self-hosted apps</strong><span>Run the tools you rely on, such as n8n and Remote.</span></li>
+          <li><strong>Plain answers</strong><span>We explain what you need and why.</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>TapVPS is a product of <a href="https://pixlotech.com">Pixlotech</a>, operated by Pixlo Holdings LLC.</p>
+    <p>© <span id="year">2026</span> Pixlo Holdings LLC · Helena, Montana · <a href="mailto:hello@pixlotech.com">hello@pixlotech.com</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
